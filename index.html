@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Burger Station · French Street Food Halal — Bois-Colombes (92)</title>
+  <meta name="description" content="Burger Station — French street food halal &amp; fait maison à Bois-Colombes (92). Burgers, sandwichs, tacos, pizzas et crêpes préparés minute. Commandez en ligne ou en livraison.">
+  <link rel="icon" href="assets/logo.png">
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <!-- ===================== HEADER ===================== -->
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a href="#top" class="brand">
+        <img src="assets/logo.png" alt="Burger Station" class="brand-logo">
+        <span class="brand-text">
+          <span class="brand-name">Burger Station</span>
+          <span class="brand-tag">French Street Food · 92</span>
+        </span>
+      </a>
+
+      <nav class="nav-desktop" aria-label="Navigation principale">
+        <a href="#menu" class="nav-link">Menu</a>
+        <a href="#commander" class="nav-link">Commander</a>
+        <a href="#avis" class="nav-link">Avis</a>
+        <a href="#contact" class="nav-link">Contact</a>
+        <button class="cart-pill" data-open-cart type="button">Panier · <span data-cart-count>0</span></button>
+        <a href="#commander" class="btn btn-gold btn-sm">Commander</a>
+      </nav>
+
+      <div class="nav-mobile-actions">
+        <button class="cart-pill" data-open-cart type="button">Panier · <span data-cart-count>0</span></button>
+        <button class="burger-btn" data-toggle-nav aria-label="Ouvrir le menu" aria-expanded="false" type="button">☰</button>
+      </div>
+    </div>
+
+    <nav class="nav-mobile" data-mobile-nav hidden aria-label="Navigation mobile">
+      <a href="#menu" class="nav-mobile-link" data-close-nav>Menu</a>
+      <a href="#commander" class="nav-mobile-link" data-close-nav>Commander</a>
+      <a href="#avis" class="nav-mobile-link" data-close-nav>Avis</a>
+      <a href="#contact" class="nav-mobile-link" data-close-nav>Contact</a>
+    </nav>
+  </header>
+
+  <!-- ===================== HERO ===================== -->
+  <section class="hero">
+    <div class="hero-media" aria-hidden="true"></div>
+    <div class="hero-overlay" aria-hidden="true"></div>
+    <div class="container hero-content">
+      <div class="hero-copy">
+        <span class="hero-eyebrow">★ French Street Food ★</span>
+        <h1 class="hero-title">Le vrai goût du fait maison</h1>
+        <p class="hero-sub">Burgers, tacos, pizzas &amp; crêpes — 100% halal, préparés minute à Bois-Colombes.</p>
+        <div class="hero-rating">
+          <span class="hero-rating-score">4,9</span>
+          <span class="hero-rating-stars">★★★★★</span>
+          <span class="hero-rating-count">354 avis Google · Halal</span>
+        </div>
+        <div class="hero-actions">
+          <a href="#menu" class="btn btn-gold btn-lg">Voir le menu</a>
+          <a href="#commander" class="btn btn-outline-gold btn-lg">Commander</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== SERVICES BAND ===================== -->
+  <div class="services-band">
+    <div class="container services-inner">
+      <div class="service"><span class="service-title">100% Halal</span><span class="service-sub">AVS Achahada</span></div>
+      <div class="service"><span class="service-title">Fait Maison</span><span class="service-sub">Préparé minute</span></div>
+      <div class="service"><span class="service-title">Terrasse</span><span class="service-sub">Match &amp; convivialité</span></div>
+      <div class="service"><span class="service-title">Bois-Colombes</span><span class="service-sub">3 Av. Gambetta · 92</span></div>
+    </div>
+  </div>
+
+  <!-- ===================== MENU ===================== -->
+  <section id="menu" class="section container reveal">
+    <div class="section-head">
+      <span class="stars-sep">★ ★ ★</span>
+      <h2 class="section-title">Notre Menu</h2>
+      <p class="section-lead">Burgers, sandwichs, tacos, pizzas et crêpes salées — tout est préparé maison avec des produits frais et 100% halal.</p>
+    </div>
+
+    <div class="menu-tabs" data-menu-tabs role="tablist" aria-label="Catégories du menu"></div>
+    <div class="menu-grid" data-menu-grid></div>
+  </section>
+
+  <!-- ===================== COMMANDER ===================== -->
+  <section id="commander" class="section-dark reveal">
+    <div class="container section">
+      <div class="section-head">
+        <span class="stars-sep">★ ★ ★</span>
+        <h2 class="section-title on-dark">Commander en ligne</h2>
+        <p class="section-lead on-dark-muted">À emporter, en livraison ou payé en ligne — récupérez vos plats sans attendre.</p>
+      </div>
+      <div class="order-grid">
+        <div class="order-card">
+          <span class="order-card-title">Payer &amp; retirer</span>
+          <p class="order-card-text">Composez votre commande, payez en ligne par carte et récupérez-la en boutique, prête à l'heure choisie.</p>
+          <button class="btn btn-gold btn-lg" data-open-cart type="button">Composer ma commande</button>
+        </div>
+        <div class="order-card">
+          <span class="order-card-title">Livraison</span>
+          <p class="order-card-text">Faites-vous livrer à domicile en quelques minutes via Uber Eats.</p>
+          <a class="btn btn-on-dark btn-lg" href="https://www.ubereats.com/" target="_blank" rel="noopener">Uber Eats</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== AVIS ===================== -->
+  <section id="avis" class="section-brown reveal">
+    <div class="container section">
+      <div class="section-head">
+        <span class="stars-sep">★ ★ ★</span>
+        <h2 class="section-title on-dark">Ils adorent</h2>
+        <p class="section-lead on-dark-muted">4,9/5 · 354 avis Google</p>
+      </div>
+      <div class="reviews-carousel" data-reviews-carousel>
+        <div class="reviews-track" data-reviews-track></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== À PROPOS ===================== -->
+  <section id="apropos" class="section container reveal">
+    <div class="about-grid">
+      <div class="about-copy">
+        <span class="stars-sep">★ ★ ★</span>
+        <h2 class="section-title">Le fait maison, sans compromis</h2>
+        <p class="about-text">Chez Burger Station, tout est préparé minute : pain brioché, viandes marinées, sauces maison et produits frais sélectionnés chaque jour. Une street food généreuse et 100% halal, au cœur de Bois-Colombes.</p>
+        <div class="seals">
+          <span class="seal">Halal<br>AVS</span>
+          <span class="seal seal-gold">Fait<br>Maison</span>
+          <span class="seal">4,9★<br>Google</span>
+        </div>
+      </div>
+      <div class="about-media" role="img" aria-label="La boutique Burger Station"></div>
+    </div>
+  </section>
+
+  <!-- ===================== CONTACT ===================== -->
+  <section id="contact" class="section-contact reveal">
+    <div class="container section">
+      <div class="contact-grid">
+        <div class="contact-info">
+          <div class="section-head-left">
+            <span class="stars-sep">★ ★ ★</span>
+            <h2 class="section-title">Nous trouver</h2>
+          </div>
+          <div class="contact-lines">
+            <div><span class="contact-label">Adresse</span><br>3 Av. Gambetta, 92270 Bois-Colombes</div>
+            <div><span class="contact-label">Téléphone</span><br><a href="tel:+33977324572">09 77 32 45 72</a></div>
+          </div>
+          <div class="hours">
+            <span class="contact-label hours-label">Horaires</span>
+            <div data-hours></div>
+          </div>
+          <a class="btn btn-outline btn-md" href="https://www.google.com/maps/search/?api=1&amp;query=3+Av.+Gambetta+92270+Bois-Colombes" target="_blank" rel="noopener">Itinéraire Google Maps</a>
+        </div>
+        <div class="contact-map">
+          <iframe
+            title="Plan — 3 Av. Gambetta, 92270 Bois-Colombes"
+            src="https://maps.google.com/maps?q=3%20Av.%20Gambetta%2C%2092270%20Bois-Colombes&z=16&output=embed"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            allowfullscreen></iframe>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <div class="footer-brand-head">
+          <img src="assets/logo.png" alt="Burger Station" class="footer-logo">
+          <span class="footer-brand-name">Burger Station</span>
+        </div>
+        <p class="footer-desc">French street food halal &amp; fait maison à Bois-Colombes (92). Burgers, tacos, pizzas et crêpes préparés minute.</p>
+      </div>
+      <div class="footer-col">
+        <span class="footer-col-title">Navigation</span>
+        <a href="#menu" class="footer-link">Menu</a>
+        <a href="#commander" class="footer-link">Commander</a>
+        <a href="#avis" class="footer-link">Avis</a>
+        <a href="#contact" class="footer-link">Contact</a>
+      </div>
+      <div class="footer-col">
+        <span class="footer-col-title">Contact</span>
+        <span class="footer-muted">3 Av. Gambetta, 92270 Bois-Colombes</span>
+        <a href="tel:+33977324572" class="footer-link">09 77 32 45 72</a>
+        <span class="footer-muted">Halal AVS · Fait maison</span>
+      </div>
+    </div>
+    <div class="footer-bar">
+      <div class="container footer-bar-inner">
+        <span>© 2026 Burger Station — Bois-Colombes (92)</span>
+        <span>French Street Food · 100% Halal</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ===================== CART DRAWER ===================== -->
+  <div class="drawer-root" data-drawer hidden>
+    <div class="drawer-scrim" data-close-cart></div>
+    <aside class="drawer" role="dialog" aria-modal="true" aria-label="Ma commande">
+      <div class="drawer-head">
+        <span class="drawer-title">Ma commande</span>
+        <button class="icon-btn" data-close-cart aria-label="Fermer" type="button">×</button>
+      </div>
+      <div class="drawer-body" data-cart-lines></div>
+      <div class="drawer-foot">
+        <div class="drawer-total">
+          <span class="drawer-total-label">Total</span>
+          <span class="drawer-total-value" data-cart-total>0,00 €</span>
+        </div>
+        <button class="btn-pay" data-go-pay type="button" disabled>Payer avec Stripe</button>
+      </div>
+    </aside>
+  </div>
+
+  <!-- ===================== PAYMENT MODAL ===================== -->
+  <div class="modal-root" data-pay-modal hidden>
+    <div class="modal-scrim" data-back-to-cart></div>
+    <div class="modal" role="dialog" aria-modal="true" aria-label="Paiement">
+      <div class="modal-head">
+        <span class="modal-title">Paiement</span>
+        <button class="icon-btn" data-back-to-cart aria-label="Fermer" type="button">×</button>
+      </div>
+      <div class="pay-summary">
+        <span><span data-pay-count>0</span> article(s)</span>
+        <span class="pay-summary-total" data-pay-total>0,00 €</span>
+      </div>
+      <form class="pay-form" data-pay-form>
+        <label class="field">
+          <span class="field-label">Email</span>
+          <input class="field-input" type="email" name="email" placeholder="vous@email.fr" required>
+        </label>
+        <label class="field">
+          <span class="field-label">Numéro de carte</span>
+          <input class="field-input" name="card" placeholder="1234 1234 1234 1234" inputmode="numeric" autocomplete="cc-number">
+        </label>
+        <div class="field-row">
+          <label class="field">
+            <span class="field-label">Expiration</span>
+            <input class="field-input" name="exp" placeholder="MM / AA" autocomplete="cc-exp">
+          </label>
+          <label class="field">
+            <span class="field-label">CVC</span>
+            <input class="field-input" name="cvc" placeholder="123" inputmode="numeric" autocomplete="cc-csc">
+          </label>
+        </div>
+        <label class="field">
+          <span class="field-label">Nom sur la carte</span>
+          <input class="field-input" name="name" placeholder="Prénom Nom" autocomplete="cc-name">
+        </label>
+        <button type="submit" class="btn-pay" data-pay-submit>Payer <span data-pay-total>0,00 €</span></button>
+        <span class="pay-note">🔒 Paiement sécurisé via Stripe · Démo</span>
+      </form>
+    </div>
+  </div>
+
+  <!-- ===================== SUCCESS MODAL ===================== -->
+  <div class="modal-root" data-success-modal hidden>
+    <div class="modal-scrim"></div>
+    <div class="modal modal-success" role="dialog" aria-modal="true" aria-label="Commande confirmée">
+      <span class="success-check">✓</span>
+      <h3 class="success-title">Commande confirmée</h3>
+      <p class="success-text">Merci ! Votre commande <strong data-order-id></strong> est en préparation. Vous pouvez venir la récupérer au 3 Av. Gambetta.</p>
+      <button class="btn btn-gold btn-md" data-reset-order type="button">Fermer</button>
+    </div>
+  </div>
+
+  <script src="js/app.js"></script>
+</body>
+</html>

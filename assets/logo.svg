@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200" role="img" aria-label="Burger Station">
+  <defs>
+    <linearGradient id="chrome" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#E8EAEC"/>
+      <stop offset="0.5" stop-color="#A8AAAE"/>
+      <stop offset="1" stop-color="#8E9094"/>
+    </linearGradient>
+  </defs>
+  <circle cx="100" cy="100" r="98" fill="url(#chrome)"/>
+  <circle cx="100" cy="100" r="90" fill="#141414"/>
+  <circle cx="100" cy="100" r="82" fill="none" stroke="#C9A227" stroke-width="1.5"/>
+  <!-- curved top text -->
+  <path id="top-arc" d="M 40 100 A 60 60 0 0 1 160 100" fill="none"/>
+  <path id="bot-arc" d="M 44 108 A 56 56 0 0 0 156 108" fill="none"/>
+  <text fill="#C9A227" font-family="'Bebas Neue', sans-serif, Arial" font-size="17" letter-spacing="3" text-anchor="middle">
+    <textPath href="#top-arc" startOffset="50%">BURGER STATION</textPath>
+  </text>
+  <text fill="#C7C9CC" font-family="'Bebas Neue', sans-serif, Arial" font-size="9" letter-spacing="4" text-anchor="middle">
+    <textPath href="#bot-arc" startOffset="50%">FRENCH STREET FOOD</textPath>
+  </text>
+  <!-- stars -->
+  <text x="100" y="150" fill="#C9A227" font-size="11" letter-spacing="3" text-anchor="middle">★ ★ ★</text>
+  <!-- burger monogram -->
+  <g transform="translate(100 92)">
+    <ellipse cx="0" cy="-14" rx="26" ry="12" fill="#3a2c22"/>
+    <circle cx="-8" cy="-18" r="1.4" fill="#C9A227"/>
+    <circle cx="2" cy="-20" r="1.4" fill="#C9A227"/>
+    <circle cx="10" cy="-16" r="1.4" fill="#C9A227"/>
+    <rect x="-26" y="-6" width="52" height="5" rx="2.5" fill="#7CB342"/>
+    <rect x="-26" y="-1" width="52" height="7" rx="2" fill="#8a4a2a"/>
+    <rect x="-26" y="5" width="52" height="4" rx="2" fill="#F2B705"/>
+    <ellipse cx="0" cy="13" rx="26" ry="9" fill="#3a2c22"/>
+  </g>
+</svg>
